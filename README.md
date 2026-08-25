@@ -131,7 +131,7 @@ console.log(ananas); // 🍍
 </details>
 
 
-## ☮️ syntaxe "rest"
+## syntaxe "rest"
 
 ### Objets
 
@@ -183,17 +183,39 @@ console.log(others); // ["Paul", "Pierre"];
 
 Crée deux variables pour les deux premiers fruits et utilise l'opérateur rest pour les dernier.
 
-```codesandbox
-https://codesandbox.io/s/spread-operator-36832
-```
+{% capture my_html %}
+<h1>Exercise Destructuring 1</h1>
+    <p>
+      Here you'll find an array containing emojis of fruits, create a variable
+      for each element using array destructuring
+    </p>
+{% endcapture %}
 
-```hidden 
-Montrer la solution|||javascript|||Problèmes pour trouver la solution ? |||0|||Cacher
+{% capture my_js %}
+const fruits = ["🍏", "🍍", "🥝", "🥑", "🍒", "🍓"];
+
+// Write your code here
+
+{% endcapture %}
+
+{% include playground.html
+  id="demo"
+  initial_html=my_html
+  initial_js=my_js
+  default_tab="js"
+%}
+
+<details markdown="1">
+<summary>Show solution</summary>
+
+```javascript
 const [apple, ananas, ...otherFruits] = fruits ;
-console.log(pomme); // 🍏
+console.log(apple); // 🍏
 console.log(ananas); // 🍍
 console.log(otherFruits); // ["🥝", "🥑", "🍒", "🍓"]
+console.log('Hello');
 ```
+</details>
 
 ---
 
